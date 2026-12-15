@@ -37,11 +37,11 @@ def clone(repo, ref, dest):
     return git("rev-parse", "HEAD", cwd=dest)
 
 
-def snapshot(src, dst):
+def snapshot(src, dst, require_license=True):
     dst.mkdir(parents=True)
     archive = subprocess.check_output(["git", "archive", "HEAD"], cwd=src)
     subprocess.run(["tar", "-xf", "-", "-C", str(dst)], input=archive, check=True)
-    if not (dst / "LICENSE").is_file():
+    if require_license and not (dst / "LICENSE").is_file():
         raise RuntimeError(f"Missing upstream license: {dst}")
 
 
@@ -96,6 +96,7 @@ def main():
         if indexed != declared:
             raise RuntimeError(f"Index/list mismatch: {sorted(declared ^ indexed)}")
         result, refs, source_records, seen = [], [], [], set()
+        main_sources = {}
         # Preserve published versions with distinct API slots, including original code and license.
         for e in official["modules"]:
             mid, old_tag = safe(e["id"]), safe(e["tag"])
@@ -109,7 +110,19 @@ def main():
             src = clones / tag
             sha = clone(e["repo"], old_tag, src)
             target = stage / "modules" / mid / f"api-{api}"
-            snapshot(src, target)
+            snapshot(src, target, require_license=False)
+            if mid not in main_sources:
+                main_src = clones / f"main-{mid}"
+                main_sha = clone(e["repo"], "main", main_src)
+                main_target = upstream / "modules" / mid
+                snapshot(main_src, main_target)
+                main_sources[mid] = (main_sha, main_target)
+            main_sha, main_target = main_sources[mid]
+            license_source = old_tag
+            if not (target / "LICENSE").is_file():
+                shutil.copy2(main_target / "LICENSE", target / "LICENSE")
+                license_source = f"main@{main_sha}"
+                print(f"Preserved GPL license from upstream main for {mid} {old_tag}", flush=True)
             for filename in FILES:
                 actual = hashlib.sha256((target / filename).read_bytes()).hexdigest()
                 if actual != e["sha256"][filename]:
@@ -122,7 +135,8 @@ def main():
             result.append({**e, "repo": DEST, "tag": tag})
             source_records.append({"id": mid, "api": api, "version": e["version"],
                                    "upstream_repo": e["repo"], "upstream_tag": old_tag,
-                                   "upstream_commit": sha, "mirror_tag": tag,
+                                   "upstream_commit": sha, "upstream_main_commit": main_sha,
+                                   "license_source": license_source, "mirror_tag": tag,
                                    "path": str(target.relative_to(stage))})
             print(f"Verified {mid} {e['version']} API {api}", flush=True)
         write_json(stage / "index.json", {**official, "modules": result})
