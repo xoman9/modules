@@ -1,0 +1,36 @@
+name: Port checked JAR modules to JavaScript
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/port_jar_modules.py'
+      - 'scripts/jar_html_adapter.js'
+      - 'scripts/test_jar_html_adapter.js'
+      - '.github/workflows/port-jar-modules.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: port-jar-modules-main
+  cancel-in-progress: false
+jobs:
+  port:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test and publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/test_jar_html_adapter.js scripts/jar_html_adapter.js
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python scripts/port_jar_modules.py
