@@ -1,0 +1,17 @@
+{
+  "id": "taiquan",
+  "name": "泰圈",
+  "version": "1.0.0",
+  "description": "泰剧 · 泰影 · 华语 · 短剧",
+  "runtime": "js",
+  "api": 2,
+  "adult": false,
+  "hosts": [
+    "qbfbf.zshtys888.com",
+    "rgxbm.xiaoxiangkj.com",
+    "*.xn--vhq3x51dn9bivas49nfps.com"
+  ],
+  "capabilities": ["search"],
+  "baseUrl": "https://taiquan.vip",
+  "allowEmptyCatalog": true
+}

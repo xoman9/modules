@@ -1,0 +1,249 @@
+{
+  "modules": [
+    {
+      "id": "beabox",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/beabox",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "f8ae87e96f79a2b01e6f8f4aeae91601b30a00f3",
+      "upstream_main_commit": "dc3d8060f5698d7d40fb6a3b21eea5fcc5df2352",
+      "license_source": "main@dc3d8060f5698d7d40fb6a3b21eea5fcc5df2352",
+      "mirror_tag": "module-beabox-api1-v1.0.1",
+      "path": "modules/beabox/api-1"
+    },
+    {
+      "id": "chaoliu",
+      "api": 1,
+      "version": "1.0.9",
+      "upstream_repo": "guoapp-modules/chaoliu",
+      "upstream_tag": "v1.0.9",
+      "upstream_commit": "3e1c21923b52d5cd065aab1f33e3f98edc5fd546",
+      "upstream_main_commit": "3e1c21923b52d5cd065aab1f33e3f98edc5fd546",
+      "license_source": "v1.0.9",
+      "mirror_tag": "module-chaoliu-api1-v1.0.9",
+      "path": "modules/chaoliu/api-1"
+    },
+    {
+      "id": "dsd",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/dsd",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "436b094fca31e7fe6f440c83e65ecc1a3261b154",
+      "upstream_main_commit": "58ea180f81ea3fefc1fd90aeefcbae715db11420",
+      "license_source": "main@58ea180f81ea3fefc1fd90aeefcbae715db11420",
+      "mirror_tag": "module-dsd-api1-v1.0.1",
+      "path": "modules/dsd/api-1"
+    },
+    {
+      "id": "duanju-one",
+      "api": 1,
+      "version": "1.0.0",
+      "upstream_repo": "guoapp-modules/duanju-one",
+      "upstream_tag": "v1.0.0",
+      "upstream_commit": "dd7b89778b6693b82e27d17b9131abe7b51c205f",
+      "upstream_main_commit": "dd7b89778b6693b82e27d17b9131abe7b51c205f",
+      "license_source": "v1.0.0",
+      "mirror_tag": "module-duanju-one-api1-v1.0.0",
+      "path": "modules/duanju-one/api-1"
+    },
+    {
+      "id": "guipian",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/guipian",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "7cc1e98ee8064a0670c6304bd7be9490fa533664",
+      "upstream_main_commit": "798569785fb9a36cb3dbaa97550c339355e5d126",
+      "license_source": "main@798569785fb9a36cb3dbaa97550c339355e5d126",
+      "mirror_tag": "module-guipian-api1-v1.0.1",
+      "path": "modules/guipian/api-1"
+    },
+    {
+      "id": "hanime1",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/hanime1",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "15e0a6942440a4b01491489f302ac3267b64b7a3",
+      "upstream_main_commit": "9ddeca08004543d45c15e856271d6cc605a98ec2",
+      "license_source": "main@9ddeca08004543d45c15e856271d6cc605a98ec2",
+      "mirror_tag": "module-hanime1-api1-v1.0.1",
+      "path": "modules/hanime1/api-1"
+    },
+    {
+      "id": "hanxiaoquan",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/hanxiaoquan",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "20383d69e03cd390c09fa3506ce87c8762e5e477",
+      "upstream_main_commit": "41d29eefed5db2ce3b4af317ad4f9bd1b1d5821d",
+      "license_source": "main@41d29eefed5db2ce3b4af317ad4f9bd1b1d5821d",
+      "mirror_tag": "module-hanxiaoquan-api1-v1.0.1",
+      "path": "modules/hanxiaoquan/api-1"
+    },
+    {
+      "id": "heitao",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/heitao",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "2bd587bf1b0e9925caaa1eac1b9960764f44ad5c",
+      "upstream_main_commit": "09371e411c7db5ad27e85321140f682de9ecfc52",
+      "license_source": "main@09371e411c7db5ad27e85321140f682de9ecfc52",
+      "mirror_tag": "module-heitao-api1-v1.0.1",
+      "path": "modules/heitao/api-1"
+    },
+    {
+      "id": "huangdou",
+      "api": 1,
+      "version": "1.0.0",
+      "upstream_repo": "guoapp-modules/huangdou",
+      "upstream_tag": "v1.0.0",
+      "upstream_commit": "397d41b76224956d44d8eacff7eb32ce05b94665",
+      "upstream_main_commit": "6cd23768d64a7e77d946d168ad4656e93e9e6b18",
+      "license_source": "v1.0.0",
+      "mirror_tag": "module-huangdou-api1-v1.0.0",
+      "path": "modules/huangdou/api-1"
+    },
+    {
+      "id": "huangguo-old",
+      "api": 1,
+      "version": "1.0.0",
+      "upstream_repo": "guoapp-modules/huangguo-old",
+      "upstream_tag": "v1.0.0",
+      "upstream_commit": "25abad55c847fbf30ea58aaa81439195980ee512",
+      "upstream_main_commit": "32145df953b09c66d01e47f149ee543138dc5f5c",
+      "license_source": "v1.0.0",
+      "mirror_tag": "module-huangguo-old-api1-v1.0.0",
+      "path": "modules/huangguo-old/api-1"
+    },
+    {
+      "id": "huangguo-video",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/huangguo-video",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "a49d40bce0948d2c358d121b359a33076ed2a892",
+      "upstream_main_commit": "4bd2b0c2292ba9205dfcb1f1e74995fcda68b5c0",
+      "license_source": "main@4bd2b0c2292ba9205dfcb1f1e74995fcda68b5c0",
+      "mirror_tag": "module-huangguo-video-api1-v1.0.1",
+      "path": "modules/huangguo-video/api-1"
+    },
+    {
+      "id": "huangguoai",
+      "api": 1,
+      "version": "1.0.2",
+      "upstream_repo": "guoapp-modules/huangguoai",
+      "upstream_tag": "v1.0.2",
+      "upstream_commit": "fb097abdc4de8138278efc666973fcf81e47ad53",
+      "upstream_main_commit": "7782cda50fc3095f050f73e75ae191e49b567925",
+      "license_source": "v1.0.2",
+      "mirror_tag": "module-huangguoai-api1-v1.0.2",
+      "path": "modules/huangguoai/api-1"
+    },
+    {
+      "id": "huangju",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/huangju",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "60a0d0095af4beb737125ddd390f4e091f97acea",
+      "upstream_main_commit": "587674e7dc26030d45fc6ed09dc8f50a55da0843",
+      "license_source": "main@587674e7dc26030d45fc6ed09dc8f50a55da0843",
+      "mirror_tag": "module-huangju-api1-v1.0.1",
+      "path": "modules/huangju/api-1"
+    },
+    {
+      "id": "ikanbot",
+      "api": 1,
+      "version": "1.0.5",
+      "upstream_repo": "guoapp-modules/ikanbot",
+      "upstream_tag": "v1.0.5",
+      "upstream_commit": "ab2bbeb68ef46916094613fb6f078289817c1963",
+      "upstream_main_commit": "ab2bbeb68ef46916094613fb6f078289817c1963",
+      "license_source": "v1.0.5",
+      "mirror_tag": "module-ikanbot-api1-v1.0.5",
+      "path": "modules/ikanbot/api-1"
+    },
+    {
+      "id": "jinguoduanju",
+      "api": 1,
+      "version": "1.0.1",
+      "upstream_repo": "guoapp-modules/jinguoduanju",
+      "upstream_tag": "v1.0.1",
+      "upstream_commit": "a6020ab2f01c7aba1910eef103fc063ae7322850",
+      "upstream_main_commit": "1667f8539f2d4847e2f3bed71d4d6b14a8a7d6b4",
+      "license_source": "main@1667f8539f2d4847e2f3bed71d4d6b14a8a7d6b4",
+      "mirror_tag": "module-jinguoduanju-api1-v1.0.1",
+      "path": "modules/jinguoduanju/api-1"
+    },
+    {
+      "id": "missav",
+      "api": 1,
+      "version": "1.0.2",
+      "upstream_repo": "guoapp-modules/missav",
+      "upstream_tag": "v1.0.2",
+      "upstream_commit": "d61c56068750568cb01e34890172e135c5338881",
+      "upstream_main_commit": "d61c56068750568cb01e34890172e135c5338881",
+      "license_source": "v1.0.2",
+      "mirror_tag": "module-missav-api1-v1.0.2",
+      "path": "modules/missav/api-1"
+    },
+    {
+      "id": "sorani",
+      "api": 1,
+      "version": "1.0.2",
+      "upstream_repo": "guoapp-modules/sorani",
+      "upstream_tag": "v1.0.2",
+      "upstream_commit": "aa0a309aa53e12fd1945e396ccabdff17ddd1755",
+      "upstream_main_commit": "aa0a309aa53e12fd1945e396ccabdff17ddd1755",
+      "license_source": "v1.0.2",
+      "mirror_tag": "module-sorani-api1-v1.0.2",
+      "path": "modules/sorani/api-1"
+    },
+    {
+      "id": "taiquan",
+      "api": 2,
+      "version": "1.0.0",
+      "upstream_repo": "guoapp-modules/taiquan",
+      "upstream_tag": "v1.0.0",
+      "upstream_commit": "9dfc9828fda2ac7ee51e80210639faedd2bceef8",
+      "upstream_main_commit": "9dfc9828fda2ac7ee51e80210639faedd2bceef8",
+      "license_source": "v1.0.0",
+      "mirror_tag": "module-taiquan-api2-v1.0.0",
+      "path": "modules/taiquan/api-2"
+    },
+    {
+      "id": "yeguo",
+      "api": 1,
+      "version": "1.0.2",
+      "upstream_repo": "guoapp-modules/yeguo",
+      "upstream_tag": "v1.0.2",
+      "upstream_commit": "073f3ec36be9fbb0a2a8892cabdc9ae4962c6915",
+      "upstream_main_commit": "212afe313ab013eb4a9e887a207bdbca9636a66d",
+      "license_source": "v1.0.2",
+      "mirror_tag": "module-yeguo-api1-v1.0.2",
+      "path": "modules/yeguo/api-1"
+    }
+  ],
+  "upstream": {
+    "guoapp-modules/index": {
+      "ref": "main",
+      "commit": "f9b3b3665ae98cf6dd65b6aea32d1979e086f05c",
+      "path": "upstream/index"
+    },
+    "guoapp-modules/template": {
+      "ref": "main",
+      "commit": "95eb1e83649981f851903412f2174d3cf85aa646",
+      "path": "upstream/template"
+    },
+    "guoapp-modules/.github": {
+      "ref": "main",
+      "commit": "f781b87a7479e762995975ae1fe84be8ce541024",
+      "path": "upstream/shared"
+    }
+  }
+}
