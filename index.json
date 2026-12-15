@@ -58,17 +58,17 @@
       }
     },
     {
-      "id": "guipian",
-      "name": "鬼片",
-      "version": "1.0.1",
-      "description": "鬼片 · 电视剧 · 动漫",
+    "id": "jable",
+      "name": "Jable",
+      "version": "1.0.0",
+      "description": "CatVod Java 移植 · 公開頁面分類與搜尋 · 僅直接媒體",
       "api": 1,
-      "adult": false,
-      "repo": "guoapp-modules/guipian",
-      "tag": "v1.0.1",
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jable-api1-v1.0.0",
       "sha256": {
-        "manifest.json": "bbfd41262474a930e7317347555fc9e97beb0672de8ff0bcff74374c3ce25098",
-        "main.js": "63c43a0c808b915ea55952c3d4f6c6d9f2ed27155ae0486c2030edb80ffc1099"
+        "manifest.json": "217d31b263b153b819b619985ffb12fe3b73d1c960447dff34048af696325617",
+        "main.js": "ae9004ac307120615002ee561d6eac072349932355f40c12d5cc64604f979100"
       }
     },
     {
