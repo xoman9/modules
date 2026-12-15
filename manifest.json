@@ -1,0 +1,16 @@
+{
+  "id": "jav-api-apilyzy-com-4f782787",
+  "name": "老鸭资源 · JSON",
+  "version": "1.0.0",
+  "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "api.apilyzy.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
