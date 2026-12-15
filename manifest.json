@@ -1,0 +1,16 @@
+{
+  "id": "jav-lbapi9-com-707d15f1",
+  "name": "乐播资源 · JSON",
+  "version": "1.0.0",
+  "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "lbapi9.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
