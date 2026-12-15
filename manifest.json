@@ -1,0 +1,16 @@
+{
+  "id": "jav-api-maozyapi-com-f5018e56",
+  "name": "色猫资源（慢） · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "api.maozyapi.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
