@@ -1,0 +1,1441 @@
+{
+  "source": "https://raw.githubusercontent.com/shichuanenhui/TvBox/244c9d86055f93ad73cd8590030932f0c5f79e0e/jav.json",
+  "source_commit": "244c9d86055f93ad73cd8590030932f0c5f79e0e",
+  "source_blob_sha": "e3b70aee00a7745f0ae0989d1a44081f43090ada",
+  "total": 127,
+  "modules": 36,
+  "status_counts": {
+    "unsupported": 16,
+    "converted": 36,
+    "duplicate": 75
+  },
+  "input_type_counts": {
+    "3": 16,
+    "0": 81,
+    "1": 30
+  },
+  "modules_generated": [
+    {
+      "id": "jav-bttcj-com-b1562c53",
+      "name": "博天堂 · XML",
+      "type": 0,
+      "source_count": 9,
+      "external_parser_omitted": true,
+      "tag": "module-jav-bttcj-com-b1562c53-api1-v1.0.0"
+    },
+    {
+      "id": "jav-msnii-com-c9f3f660",
+      "name": "美少女 · XML",
+      "type": 0,
+      "source_count": 8,
+      "external_parser_omitted": false,
+      "tag": "module-jav-msnii-com-c9f3f660-api1-v1.0.0"
+    },
+    {
+      "id": "jav-xrbsp-com-2f3165dc",
+      "name": "淫水机 · XML",
+      "type": 0,
+      "source_count": 6,
+      "external_parser_omitted": false,
+      "tag": "module-jav-xrbsp-com-2f3165dc-api1-v1.0.0"
+    },
+    {
+      "id": "jav-kkzy-me-2ccce283",
+      "name": "KK写真资源-伦理 · JSON",
+      "type": 1,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-kkzy-me-2ccce283-api1-v1.0.0"
+    },
+    {
+      "id": "jav-fhapi9-com-a0692be8",
+      "name": "番号资源 · XML",
+      "type": 0,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-fhapi9-com-a0692be8-api1-v1.0.0"
+    },
+    {
+      "id": "jav-api-apilyzy-com-608e9569",
+      "name": "花椒资源 · XML",
+      "type": 0,
+      "source_count": 2,
+      "external_parser_omitted": false,
+      "tag": "module-jav-api-apilyzy-com-608e9569-api1-v1.0.0"
+    },
+    {
+      "id": "jav-lbapi9-com-a7902ef6",
+      "name": "乐播 · XML",
+      "type": 0,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-lbapi9-com-a7902ef6-api1-v1.0.0"
+    },
+    {
+      "id": "jav-api-maozyapi-com-f5018e56",
+      "name": "色猫资源（慢） · XML",
+      "type": 0,
+      "source_count": 2,
+      "external_parser_omitted": true,
+      "tag": "module-jav-api-maozyapi-com-f5018e56-api1-v1.0.0"
+    },
+    {
+      "id": "jav-lbapi9-com-707d15f1",
+      "name": "乐播资源 · JSON",
+      "type": 1,
+      "source_count": 4,
+      "external_parser_omitted": false,
+      "tag": "module-jav-lbapi9-com-707d15f1-api1-v1.0.0"
+    },
+    {
+      "id": "jav-apittzy-com-e24358a6",
+      "name": "探探资源（慢） · XML",
+      "type": 0,
+      "source_count": 2,
+      "external_parser_omitted": true,
+      "tag": "module-jav-apittzy-com-e24358a6-api1-v1.0.0"
+    },
+    {
+      "id": "jav-wmcj8-com-17478529",
+      "name": "成人07 · XML",
+      "type": 0,
+      "source_count": 4,
+      "external_parser_omitted": false,
+      "tag": "module-jav-wmcj8-com-17478529-api1-v1.0.0"
+    },
+    {
+      "id": "jav-fhapi9-com-02df19cc",
+      "name": "番号资源 · JSON",
+      "type": 1,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-fhapi9-com-02df19cc-api1-v1.0.0"
+    },
+    {
+      "id": "jav-apittzy-com-348ff9bb",
+      "name": "探探资源 · JSON",
+      "type": 1,
+      "source_count": 4,
+      "external_parser_omitted": false,
+      "tag": "module-jav-apittzy-com-348ff9bb-api1-v1.0.0"
+    },
+    {
+      "id": "jav-feifei67-com-c5652797",
+      "name": "成人22 · JSON",
+      "type": 1,
+      "source_count": 2,
+      "external_parser_omitted": false,
+      "tag": "module-jav-feifei67-com-c5652797-api1-v1.0.0"
+    },
+    {
+      "id": "jav-api-apilyzy-com-4f782787",
+      "name": "老鸭资源 · JSON",
+      "type": 1,
+      "source_count": 4,
+      "external_parser_omitted": false,
+      "tag": "module-jav-api-apilyzy-com-4f782787-api1-v1.0.0"
+    },
+    {
+      "id": "jav-dadiapi-com-6c82abbc",
+      "name": "大地资源 · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-dadiapi-com-6c82abbc-api1-v1.0.0"
+    },
+    {
+      "id": "jav-gdlsp-com-2535c1eb",
+      "name": "香奶儿资源 · XML",
+      "type": 0,
+      "source_count": 5,
+      "external_parser_omitted": false,
+      "tag": "module-jav-gdlsp-com-2535c1eb-api1-v1.0.0"
+    },
+    {
+      "id": "jav-api-maozyapi-com-0d1ec770",
+      "name": "成人32 · JSON",
+      "type": 1,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-api-maozyapi-com-0d1ec770-api1-v1.0.0"
+    },
+    {
+      "id": "jav-cjmygzy-com-40c63486",
+      "name": "小美眉 · XML",
+      "type": 0,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-cjmygzy-com-40c63486-api1-v1.0.0"
+    },
+    {
+      "id": "jav-kxgav-com-786364ca",
+      "name": "白嫖资源 · XML",
+      "type": 0,
+      "source_count": 5,
+      "external_parser_omitted": false,
+      "tag": "module-jav-kxgav-com-786364ca-api1-v1.0.0"
+    },
+    {
+      "id": "jav-lbapiby-com-45c50163",
+      "name": "AIvin · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-lbapiby-com-45c50163-api1-v1.0.0"
+    },
+    {
+      "id": "jav-fhapi9-com-9dce8f38",
+      "name": "番号资源(卡切) · JSON",
+      "type": 1,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-fhapi9-com-9dce8f38-api1-v1.0.0"
+    },
+    {
+      "id": "jav-api-maozyapi-com-be0a8e19",
+      "name": "Sm · XML",
+      "type": 0,
+      "source_count": 4,
+      "external_parser_omitted": false,
+      "tag": "module-jav-api-maozyapi-com-be0a8e19-api1-v1.0.0"
+    },
+    {
+      "id": "jav-mygzycj-com-3dd6b273",
+      "name": "(18+)JAV名优 · XML",
+      "type": 0,
+      "source_count": 3,
+      "external_parser_omitted": false,
+      "tag": "module-jav-mygzycj-com-3dd6b273-api1-v1.0.0"
+    },
+    {
+      "id": "jav-secj8-com-83a01f24",
+      "name": "(18+)SS资源 · XML",
+      "type": 0,
+      "source_count": 2,
+      "external_parser_omitted": false,
+      "tag": "module-jav-secj8-com-83a01f24-api1-v1.0.0"
+    },
+    {
+      "id": "jav-sdszyapi-com-71c8a108",
+      "name": "色屌丝资源 · XML",
+      "type": 0,
+      "source_count": 6,
+      "external_parser_omitted": false,
+      "tag": "module-jav-sdszyapi-com-71c8a108-api1-v1.0.0"
+    },
+    {
+      "id": "jav-caiji25-com-1234bd4e",
+      "name": "咪咪资源 · XML",
+      "type": 0,
+      "source_count": 5,
+      "external_parser_omitted": false,
+      "tag": "module-jav-caiji25-com-1234bd4e-api1-v1.0.0"
+    },
+    {
+      "id": "jav-99zy-pw-0e4f91f1",
+      "name": "成人25 · JSON",
+      "type": 1,
+      "source_count": 4,
+      "external_parser_omitted": false,
+      "tag": "module-jav-99zy-pw-0e4f91f1-api1-v1.0.0"
+    },
+    {
+      "id": "jav-91md-me-8134eaaa",
+      "name": "成人19 · JSON",
+      "type": 1,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-91md-me-8134eaaa-api1-v1.0.0"
+    },
+    {
+      "id": "jav-dadiapi-com-52ce2ea0",
+      "name": "成人09 · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-dadiapi-com-52ce2ea0-api1-v1.0.0"
+    },
+    {
+      "id": "jav-caiji25-com-2c3351a9",
+      "name": "咪咪 · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-caiji25-com-2c3351a9-api1-v1.0.0"
+    },
+    {
+      "id": "jav-caiji25-com-3e51a4e0",
+      "name": "咪咪资源站 · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": true,
+      "tag": "module-jav-caiji25-com-3e51a4e0-api1-v1.0.0"
+    },
+    {
+      "id": "jav-pgxdy-com-66230512",
+      "name": "黄AV资源(已修复) · XML",
+      "type": 0,
+      "source_count": 2,
+      "external_parser_omitted": false,
+      "tag": "module-jav-pgxdy-com-66230512-api1-v1.0.0"
+    },
+    {
+      "id": "jav-jcspcj8-com-79b0811a",
+      "name": "熊猫资源 · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-jcspcj8-com-79b0811a-api1-v1.0.0"
+    },
+    {
+      "id": "jav-reba-aishunxs-com-ab07f019",
+      "name": "热巴资源 · JSON",
+      "type": 1,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-reba-aishunxs-com-ab07f019-api1-v1.0.0"
+    },
+    {
+      "id": "jav-zmcj88-com-35e26254",
+      "name": "泡芙资源 · XML",
+      "type": 0,
+      "source_count": 1,
+      "external_parser_omitted": false,
+      "tag": "module-jav-zmcj88-com-35e26254-api1-v1.0.0"
+    }
+  ],
+  "rows": [
+    {
+      "row": 1,
+      "key": "豆瓣",
+      "name": "🌕推荐┃豆瓣",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 2,
+      "key": "Doll",
+      "name": "🔞资源┃玩偶",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 3,
+      "key": "Eighteen",
+      "name": "🔞资源┃18Av",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 4,
+      "key": "Hanime",
+      "name": "🔞资源┃H動漫",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 5,
+      "key": "Jable",
+      "name": "🔞资源┃Jable",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 6,
+      "key": "Miss",
+      "name": "🔞资源┃MissAv",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 7,
+      "key": "XMVideo",
+      "name": "🔞熊猫视频┃珍惜",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 8,
+      "key": "WWRR",
+      "name": "🔞我为人人┃珍惜",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 9,
+      "key": "J91",
+      "name": "🔞91┃珍惜",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 10,
+      "key": "Cg51",
+      "name": "🔞51吃瓜┃图密√",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 11,
+      "key": "XVideos",
+      "name": "🔞XVideos┃珍惜",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 12,
+      "key": "MiMei",
+      "name": "🔞迷妹┃珍惜",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 13,
+      "key": "ROU223",
+      "name": "🔞223ROU┃视频",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 14,
+      "key": "HiPianZhiBo",
+      "name": "🔞嗨片直播┃视频",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 15,
+      "key": "JJAiPian",
+      "name": "🔞久久爱片┃视频",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 16,
+      "key": "RouVideo",
+      "name": "🔞肉视频┃科学",
+      "type": 3,
+      "status": "unsupported",
+      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+    },
+    {
+      "row": 17,
+      "key": "*博天堂",
+      "name": "🔞博天堂",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 18,
+      "key": "美少女",
+      "name": "🔞美少女",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 19,
+      "key": "*淫水机资源",
+      "name": "🔞淫水机",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-xrbsp-com-2f3165dc",
+      "parser_omitted": false
+    },
+    {
+      "row": 20,
+      "key": "*美少女资源",
+      "name": "🔞美少女资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 21,
+      "key": "zp024",
+      "name": "🔞BT天堂-伦理",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 22,
+      "key": "*KK写真资源",
+      "name": "🔞KK写真资源-伦理",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-kkzy-me-2ccce283",
+      "parser_omitted": false
+    },
+    {
+      "row": 23,
+      "key": "zp059",
+      "name": "🔞番号资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-fhapi9-com-a0692be8",
+      "parser_omitted": false
+    },
+    {
+      "row": 24,
+      "key": "zp066",
+      "name": "🔞花椒资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-api-apilyzy-com-608e9569",
+      "parser_omitted": false
+    },
+    {
+      "row": 25,
+      "key": "zp100",
+      "name": "🔞乐播",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-lbapi9-com-a7902ef6",
+      "parser_omitted": false
+    },
+    {
+      "row": 26,
+      "key": "zp123",
+      "name": "🔞色猫资源（慢）",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-api-maozyapi-com-f5018e56",
+      "parser_omitted": false
+    },
+    {
+      "row": 27,
+      "key": "*乐播资源",
+      "name": "🔞乐播资源",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-lbapi9-com-707d15f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 28,
+      "key": "zp137",
+      "name": "🔞探探资源（慢）",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-apittzy-com-e24358a6",
+      "parser_omitted": true
+    },
+    {
+      "row": 29,
+      "key": "wmcj8.com",
+      "name": "成人07",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-wmcj8-com-17478529",
+      "parser_omitted": false
+    },
+    {
+      "row": 30,
+      "key": "💞博天堂💞",
+      "name": "💞博天堂💞",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 31,
+      "key": "💞美少女资源💞",
+      "name": "💞美少女资源💞",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 32,
+      "key": "bttcj.com",
+      "name": "成人04",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 33,
+      "key": "💞番号资源💞",
+      "name": "💞番号资源💞",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-fhapi9-com-02df19cc",
+      "parser_omitted": false
+    },
+    {
+      "row": 34,
+      "key": "💞探探资源💞",
+      "name": "💞探探资源💞",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-apittzy-com-348ff9bb",
+      "parser_omitted": false
+    },
+    {
+      "row": 35,
+      "key": "feifei67.com",
+      "name": "成人22",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-feifei67-com-c5652797",
+      "parser_omitted": false
+    },
+    {
+      "row": 36,
+      "key": "💞老鸭资源💞",
+      "name": "💞老鸭资源💞",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-api-apilyzy-com-4f782787",
+      "parser_omitted": false
+    },
+    {
+      "row": 37,
+      "key": "💞乐播资源💞",
+      "name": "💞乐播资源💞",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-lbapi9-com-707d15f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 38,
+      "key": "msnii.com",
+      "name": "成人46",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 39,
+      "key": "💞大地资源💞",
+      "name": "💞大地资源💞",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-dadiapi-com-6c82abbc",
+      "parser_omitted": false
+    },
+    {
+      "row": 40,
+      "key": "apittzy.com",
+      "name": "成人47",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-apittzy-com-348ff9bb",
+      "parser_omitted": false
+    },
+    {
+      "row": 41,
+      "key": "💞香奶儿资源💞",
+      "name": "💞香奶儿资源💞",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-gdlsp-com-2535c1eb",
+      "parser_omitted": false
+    },
+    {
+      "row": 42,
+      "key": "api.maozyapi.com",
+      "name": "成人32",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-api-maozyapi-com-0d1ec770",
+      "parser_omitted": false
+    },
+    {
+      "row": 43,
+      "key": "lbapi9.com",
+      "name": "成人50",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-lbapi9-com-707d15f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 44,
+      "key": "cjmygzy.com",
+      "name": "小美眉",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-cjmygzy-com-40c63486",
+      "parser_omitted": false
+    },
+    {
+      "row": 45,
+      "key": "*环亚",
+      "name": "环亚",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-wmcj8-com-17478529",
+      "parser_omitted": false
+    },
+    {
+      "row": 46,
+      "key": "pwd_袜子",
+      "name": "袜子",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 47,
+      "key": "💞白嫖资源💞",
+      "name": "💞白嫖资源💞",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-kxgav-com-786364ca",
+      "parser_omitted": false
+    },
+    {
+      "row": 48,
+      "key": "*AIvin",
+      "name": "AIvin",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-lbapiby-com-45c50163",
+      "parser_omitted": false
+    },
+    {
+      "row": 49,
+      "key": "kkzy.me",
+      "name": "成人51",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-kkzy-me-2ccce283",
+      "parser_omitted": false
+    },
+    {
+      "row": 50,
+      "key": "api.apilyzy.com",
+      "name": "成人71",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-api-apilyzy-com-4f782787",
+      "parser_omitted": false
+    },
+    {
+      "row": 51,
+      "key": "kxgav.com",
+      "name": "成人44",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-kxgav-com-786364ca",
+      "parser_omitted": false
+    },
+    {
+      "row": 52,
+      "key": "番号资源",
+      "name": "番号资源(卡切)",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-fhapi9-com-9dce8f38",
+      "parser_omitted": false
+    },
+    {
+      "row": 53,
+      "key": "探探资源",
+      "name": "探探资源(切)",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-apittzy-com-348ff9bb",
+      "parser_omitted": false
+    },
+    {
+      "row": 54,
+      "key": "💞淫水机资源💞",
+      "name": "💞淫水机资源💞",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-xrbsp-com-2f3165dc",
+      "parser_omitted": false
+    },
+    {
+      "row": 55,
+      "key": "Sm",
+      "name": "Sm",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-api-maozyapi-com-be0a8e19",
+      "parser_omitted": false
+    },
+    {
+      "row": 56,
+      "key": "💞色猫资源💞",
+      "name": "💞色猫资源💞",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-api-maozyapi-com-0d1ec770",
+      "parser_omitted": false
+    },
+    {
+      "row": 57,
+      "key": "wmcj8",
+      "name": "wmcj8(切)",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-wmcj8-com-17478529",
+      "parser_omitted": false
+    },
+    {
+      "row": 58,
+      "key": "(18+)JAV名优",
+      "name": "(18+)JAV名优",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-mygzycj-com-3dd6b273",
+      "parser_omitted": false
+    },
+    {
+      "row": 59,
+      "key": "bttcj",
+      "name": "*博天堂",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": true
+    },
+    {
+      "row": 60,
+      "key": "*美少女",
+      "name": "*美少女",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 61,
+      "key": "*9号资源",
+      "name": "*9号资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-fhapi9-com-a0692be8",
+      "parser_omitted": false
+    },
+    {
+      "row": 62,
+      "key": "gdlsp.com",
+      "name": "成人36",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-gdlsp-com-2535c1eb",
+      "parser_omitted": false
+    },
+    {
+      "row": 63,
+      "key": "(18+)SS资源",
+      "name": "(18+)SS资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-secj8-com-83a01f24",
+      "parser_omitted": false
+    },
+    {
+      "row": 64,
+      "key": "*天堂福利",
+      "name": "*天堂福利",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 65,
+      "key": "*JAV名优",
+      "name": "*JAV名优",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-mygzycj-com-3dd6b273",
+      "parser_omitted": false
+    },
+    {
+      "row": 66,
+      "key": "(18+)乐播",
+      "name": "(18+)乐播",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-lbapi9-com-a7902ef6",
+      "parser_omitted": false
+    },
+    {
+      "row": 67,
+      "key": "(18+)S猫资源",
+      "name": "(18+)S猫资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-api-maozyapi-com-be0a8e19",
+      "parser_omitted": false
+    },
+    {
+      "row": 68,
+      "key": "*Sm",
+      "name": "*Sm",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-api-maozyapi-com-be0a8e19",
+      "parser_omitted": false
+    },
+    {
+      "row": 69,
+      "key": "*探探",
+      "name": "*探探",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-apittzy-com-e24358a6",
+      "parser_omitted": true
+    },
+    {
+      "row": 70,
+      "key": "*乐播",
+      "name": "*乐播",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-lbapi9-com-a7902ef6",
+      "parser_omitted": false
+    },
+    {
+      "row": 71,
+      "key": "*白嫖",
+      "name": "*白嫖",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-kxgav-com-786364ca",
+      "parser_omitted": false
+    },
+    {
+      "row": 72,
+      "key": "*色屌丝资源",
+      "name": "🔞*色屌丝资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-sdszyapi-com-71c8a108",
+      "parser_omitted": false
+    },
+    {
+      "row": 73,
+      "key": "*探探资源",
+      "name": "*探探资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-apittzy-com-348ff9bb",
+      "parser_omitted": false
+    },
+    {
+      "row": 74,
+      "key": "*狼少年",
+      "name": "*狼少年",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-cjmygzy-com-40c63486",
+      "parser_omitted": false
+    },
+    {
+      "row": 75,
+      "key": "*环亚资源",
+      "name": "*环亚资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-wmcj8-com-17478529",
+      "parser_omitted": false
+    },
+    {
+      "row": 76,
+      "key": "*色色资源",
+      "name": "*色色资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-secj8-com-83a01f24",
+      "parser_omitted": false
+    },
+    {
+      "row": 77,
+      "key": "*JAV名优",
+      "name": "*JAV名优",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-mygzycj-com-3dd6b273",
+      "parser_omitted": false
+    },
+    {
+      "row": 78,
+      "key": "*美少女资源",
+      "name": "*美少女资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 79,
+      "key": "*狼少年",
+      "name": "*狼少年",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-cjmygzy-com-40c63486",
+      "parser_omitted": false
+    },
+    {
+      "row": 80,
+      "key": "*博天堂",
+      "name": "*博天堂",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 81,
+      "key": "bttcj",
+      "name": "*博天堂",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": true
+    },
+    {
+      "row": 82,
+      "key": "*天堂福利",
+      "name": "*天堂福利",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-bttcj-com-b1562c53",
+      "parser_omitted": false
+    },
+    {
+      "row": 83,
+      "key": "*CK资源",
+      "name": "*CK资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-feifei67-com-c5652797",
+      "parser_omitted": false
+    },
+    {
+      "row": 84,
+      "key": "*番号资源",
+      "name": "*番号资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-fhapi9-com-02df19cc",
+      "parser_omitted": false
+    },
+    {
+      "row": 85,
+      "key": "*9号资源",
+      "name": "*9号资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-fhapi9-com-a0692be8",
+      "parser_omitted": false
+    },
+    {
+      "row": 86,
+      "key": "*色猫资源",
+      "name": "*色猫资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-api-maozyapi-com-0d1ec770",
+      "parser_omitted": false
+    },
+    {
+      "row": 87,
+      "key": "*咪咪资源",
+      "name": "🔞咪咪资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-caiji25-com-1234bd4e",
+      "parser_omitted": false
+    },
+    {
+      "row": 88,
+      "key": "caiji25.com",
+      "name": "成人26",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-caiji25-com-1234bd4e",
+      "parser_omitted": false
+    },
+    {
+      "row": 89,
+      "key": "99zy.pw",
+      "name": "成人25",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-99zy-pw-0e4f91f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 90,
+      "key": "91md.me",
+      "name": "成人19",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-91md-me-8134eaaa",
+      "parser_omitted": false
+    },
+    {
+      "row": 91,
+      "key": "💞99资源💞",
+      "name": "💞99资源💞",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-99zy-pw-0e4f91f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 92,
+      "key": "dadiapi.com",
+      "name": "成人09",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-dadiapi-com-52ce2ea0",
+      "parser_omitted": false
+    },
+    {
+      "row": 93,
+      "key": "sdszyapi.com",
+      "name": "成人20",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-sdszyapi-com-71c8a108",
+      "parser_omitted": false
+    },
+    {
+      "row": 94,
+      "key": "*色屌丝资源",
+      "name": "*色屌丝资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-sdszyapi-com-71c8a108",
+      "parser_omitted": false
+    },
+    {
+      "row": 95,
+      "key": "*咪咪资源",
+      "name": "*咪咪资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-caiji25-com-1234bd4e",
+      "parser_omitted": false
+    },
+    {
+      "row": 96,
+      "key": "*色屌丝资源",
+      "name": "*色屌丝资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-sdszyapi-com-71c8a108",
+      "parser_omitted": false
+    },
+    {
+      "row": 97,
+      "key": "💞色屌丝资源💞",
+      "name": "💞色屌丝资源💞",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-sdszyapi-com-71c8a108",
+      "parser_omitted": false
+    },
+    {
+      "row": 98,
+      "key": "*色屌丝资源",
+      "name": "*色屌丝资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-sdszyapi-com-71c8a108",
+      "parser_omitted": false
+    },
+    {
+      "row": 99,
+      "key": "咪咪资源",
+      "name": "咪咪资源(切)",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-caiji25-com-1234bd4e",
+      "parser_omitted": false
+    },
+    {
+      "row": 100,
+      "key": "💞咪咪资源💞",
+      "name": "💞咪咪资源💞",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-caiji25-com-1234bd4e",
+      "parser_omitted": false
+    },
+    {
+      "row": 101,
+      "key": "*番号",
+      "name": "*番号",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-fhapi9-com-02df19cc",
+      "parser_omitted": false
+    },
+    {
+      "row": 102,
+      "key": "*美少女",
+      "name": "*美少女",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-msnii-com-c9f3f660",
+      "parser_omitted": false
+    },
+    {
+      "row": 103,
+      "key": "*乐播资源",
+      "name": "*乐播资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-lbapi9-com-707d15f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 104,
+      "key": "*老鸭资源",
+      "name": "*老鸭资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-api-apilyzy-com-4f782787",
+      "parser_omitted": false
+    },
+    {
+      "row": 105,
+      "key": "*咪咪",
+      "name": "*咪咪",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-caiji25-com-2c3351a9",
+      "parser_omitted": false
+    },
+    {
+      "row": 106,
+      "key": "cr32",
+      "name": "*咪咪资源站",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-caiji25-com-3e51a4e0",
+      "parser_omitted": true
+    },
+    {
+      "row": 107,
+      "key": "*99",
+      "name": "*99",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-99zy-pw-0e4f91f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 108,
+      "key": "*99资源",
+      "name": "*99资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-99zy-pw-0e4f91f1",
+      "parser_omitted": false
+    },
+    {
+      "row": 109,
+      "key": "*老鸭2",
+      "name": "*老鸭2",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-api-apilyzy-com-608e9569",
+      "parser_omitted": false
+    },
+    {
+      "row": 110,
+      "key": "*老鸭1",
+      "name": "*老鸭1",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-api-apilyzy-com-4f782787",
+      "parser_omitted": false
+    },
+    {
+      "row": 111,
+      "key": "*Sm",
+      "name": "*Sm",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-api-maozyapi-com-be0a8e19",
+      "parser_omitted": false
+    },
+    {
+      "row": 112,
+      "key": "*饮水机",
+      "name": "*饮水机",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-xrbsp-com-2f3165dc",
+      "parser_omitted": false
+    },
+    {
+      "row": 113,
+      "key": "KpgxdyE",
+      "name": "黄AV资源(已修复)",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-pgxdy-com-66230512",
+      "parser_omitted": false
+    },
+    {
+      "row": 114,
+      "key": "zp157",
+      "name": "🔞熊猫资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-jcspcj8-com-79b0811a",
+      "parser_omitted": false
+    },
+    {
+      "row": 115,
+      "key": "gdlsE",
+      "name": "香奶儿资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-gdlsp-com-2535c1eb",
+      "parser_omitted": false
+    },
+    {
+      "row": 116,
+      "key": "*热巴资源",
+      "name": "*热巴资源",
+      "type": 1,
+      "status": "converted",
+      "module": "jav-reba-aishunxs-com-ab07f019",
+      "parser_omitted": false
+    },
+    {
+      "row": 117,
+      "key": "*白嫖",
+      "name": "*白嫖",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-kxgav-com-786364ca",
+      "parser_omitted": false
+    },
+    {
+      "row": 118,
+      "key": "*白嫖资源",
+      "name": "*白嫖资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-kxgav-com-786364ca",
+      "parser_omitted": false
+    },
+    {
+      "row": 119,
+      "key": "*黄AV",
+      "name": "*黄AV",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-pgxdy-com-66230512",
+      "parser_omitted": false
+    },
+    {
+      "row": 120,
+      "key": "*淫水机资源",
+      "name": "*淫水机资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-xrbsp-com-2f3165dc",
+      "parser_omitted": false
+    },
+    {
+      "row": 121,
+      "key": "xrbsp.com",
+      "name": "成人66",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-xrbsp-com-2f3165dc",
+      "parser_omitted": false
+    },
+    {
+      "row": 122,
+      "key": "zp116",
+      "name": "*泡芙资源",
+      "type": 0,
+      "status": "converted",
+      "module": "jav-zmcj88-com-35e26254",
+      "parser_omitted": false
+    },
+    {
+      "row": 123,
+      "key": "*饮水机",
+      "name": "*饮水机",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-xrbsp-com-2f3165dc",
+      "parser_omitted": false
+    },
+    {
+      "row": 124,
+      "key": "*香奶儿",
+      "name": "*香奶儿",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-gdlsp-com-2535c1eb",
+      "parser_omitted": false
+    },
+    {
+      "row": 125,
+      "key": "*香奶儿资源",
+      "name": "*香奶儿资源",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-gdlsp-com-2535c1eb",
+      "parser_omitted": false
+    },
+    {
+      "row": 126,
+      "key": "*KK写真资源",
+      "name": "*KK写真资源",
+      "type": 1,
+      "status": "duplicate",
+      "module": "jav-kkzy-me-2ccce283",
+      "parser_omitted": false
+    },
+    {
+      "row": 127,
+      "key": "maozyapi",
+      "name": "*色猫",
+      "type": 0,
+      "status": "duplicate",
+      "module": "jav-api-maozyapi-com-f5018e56",
+      "parser_omitted": true
+    }
+  ],
+  "notes": [
+    "No TVBox Java/JAR execution or external parser services.",
+    "Converted modules marked adult=true as this is the JAV collection.",
+    "Offline schema and adapter tests only; remote catalog/playback not verified."
+  ]
+}

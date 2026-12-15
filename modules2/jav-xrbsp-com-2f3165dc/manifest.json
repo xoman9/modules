@@ -1,0 +1,16 @@
+{
+  "id": "jav-xrbsp-com-2f3165dc",
+  "name": "淫水机 · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "www.xrbsp.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

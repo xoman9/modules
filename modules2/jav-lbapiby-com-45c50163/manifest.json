@@ -1,0 +1,16 @@
+{
+  "id": "jav-lbapiby-com-45c50163",
+  "name": "AIvin · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "lbapiby.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

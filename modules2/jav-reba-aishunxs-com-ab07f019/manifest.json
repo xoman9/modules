@@ -1,0 +1,16 @@
+{
+  "id": "jav-reba-aishunxs-com-ab07f019",
+  "name": "热巴资源 · JSON",
+  "version": "1.0.0",
+  "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "reba.aishunxs.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

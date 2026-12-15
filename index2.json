@@ -1,0 +1,509 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "id": "jav-91md-me-8134eaaa",
+      "name": "成人19 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-91md-me-8134eaaa-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "bd17b1cf52e0b64fc9d792b746111db0a5dce632c27619cea9a1aeb749f9b406",
+        "main.js": "7be93f86a7eb5436fe98b19be55e72f050a70d1596df1399db98ff0ad24abb7f"
+      }
+    },
+    {
+      "id": "jav-99zy-pw-0e4f91f1",
+      "name": "成人25 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-99zy-pw-0e4f91f1-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "e2e6df3a6c8b8dc5c0e7e61e200b04c755966aaab8e12e29a19711d63b05033c",
+        "main.js": "6e2623a03d8531fbf71a28de748573176573490bbf6dd9b5a2082130a6036869"
+      }
+    },
+    {
+      "id": "jav-api-apilyzy-com-4f782787",
+      "name": "老鸭资源 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-api-apilyzy-com-4f782787-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "f18ed1c01a0cd04d43922f26ad1df96121ead35cb6361ac03575052b492b0e5d",
+        "main.js": "75500490293b09fbe5a5cbffbca9a1a1b5ed2fb5be1e3f2a9d5a111a9e214bdc"
+      }
+    },
+    {
+      "id": "jav-api-apilyzy-com-608e9569",
+      "name": "花椒资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-api-apilyzy-com-608e9569-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "44180e149b76abbf5875c46e8daa8fb79d54ffc3e2554ecd06d779fc8c72d20a",
+        "main.js": "6e3f3a8c2c8de58c5071fee09eb9731d6e8bada4600eba8e9da1344d3a11c9ab"
+      }
+    },
+    {
+      "id": "jav-api-maozyapi-com-0d1ec770",
+      "name": "成人32 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-api-maozyapi-com-0d1ec770-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "3dd2062dc4ff9fdd549f847c7102a373296185bce499e0579845d102d21724df",
+        "main.js": "193a7347bc97bcbb845d459eb5943d865b49123a51a84fba17f8dd4d176edb40"
+      }
+    },
+    {
+      "id": "jav-api-maozyapi-com-be0a8e19",
+      "name": "Sm · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-api-maozyapi-com-be0a8e19-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "22ffaa977fc32b27e223a832908e62937429663b97ae43bc8f0bfce60e921dca",
+        "main.js": "9bdbc773946bd7df0780c5da657a50271e51bc503df11c34d101d1f0eb029839"
+      }
+    },
+    {
+      "id": "jav-api-maozyapi-com-f5018e56",
+      "name": "色猫资源（慢） · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-api-maozyapi-com-f5018e56-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "bd34db1bf501652cd142aca8ca68e483d1d85ffaeff49310eeaff376ed2ad7d8",
+        "main.js": "57c99fa3e285a403f8ebcdfdc05c352ab3b02b779e0e480b08d0d34593282300"
+      }
+    },
+    {
+      "id": "jav-apittzy-com-348ff9bb",
+      "name": "探探资源 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-apittzy-com-348ff9bb-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "cfa95a5c9a9721da68a05de5ba8cc4cbff993fe88d09433982f935d763cb55a2",
+        "main.js": "20f2a47ad8512fec1a7705cff4ebae6432b56fec57f7cb14d5a06b024935d09a"
+      }
+    },
+    {
+      "id": "jav-apittzy-com-e24358a6",
+      "name": "探探资源（慢） · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-apittzy-com-e24358a6-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "fe51158b04fbd7b514c0686d9246656c4935c63090cecd3c2dd051d18530bcf7",
+        "main.js": "3242141a842186b1825c55f1ba7f24f39319c7cdf25913642bd09f4f6af413bc"
+      }
+    },
+    {
+      "id": "jav-bttcj-com-b1562c53",
+      "name": "博天堂 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-bttcj-com-b1562c53-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "f04309101973335efda9d1af2ad0f9a6ab65d82cc22c182b0bbe2e9a7e424f2b",
+        "main.js": "1167b0be61f65ae3a13031158f5b079c3b72b0d9593587d5e3ac91b889a604d0"
+      }
+    },
+    {
+      "id": "jav-caiji25-com-1234bd4e",
+      "name": "咪咪资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-caiji25-com-1234bd4e-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "cdc98b33b751cd7a1585917f460916153d1c9d1e799de0cfcb127a401fe8489d",
+        "main.js": "3ee7f76a1a54f8e98cd6fa610a0d2fa83bcedd73156ad07103c3649ec357f2de"
+      }
+    },
+    {
+      "id": "jav-caiji25-com-2c3351a9",
+      "name": "咪咪 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-caiji25-com-2c3351a9-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "880a8f26cce0ce2130f131c278f7342dd64b59e3c93352098cc1eef03a342d32",
+        "main.js": "bcdea57eee32c867c6bdea8509af925a85fa5c57d740ba37a80cd6c5ef7e0432"
+      }
+    },
+    {
+      "id": "jav-caiji25-com-3e51a4e0",
+      "name": "咪咪资源站 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-caiji25-com-3e51a4e0-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "8774e587fcabae7e64b43b076408c5b5b81ae26a233118e5b9abb87c1585a453",
+        "main.js": "b74f6bb8d4b7b48618a43ae64e8306d0f77df1d761f349197111f6961f28547e"
+      }
+    },
+    {
+      "id": "jav-cjmygzy-com-40c63486",
+      "name": "小美眉 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-cjmygzy-com-40c63486-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "4fb77237d453f8153746b7d44cff6df02a3a0e2528b2e00db5a1c9675dc291f6",
+        "main.js": "9f3c1c8fe94466e4e73a536e3a1468d7f8cff61430cbb4aba79d7c2df0971370"
+      }
+    },
+    {
+      "id": "jav-dadiapi-com-52ce2ea0",
+      "name": "成人09 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-dadiapi-com-52ce2ea0-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "a9434fca7e48cdde838576321f60c3bb415f7ba6ab873f9e8c457fe5b360b898",
+        "main.js": "b0328228de9076c19355ad846f9e25b05383c9862a8d78a682eb310613ccc872"
+      }
+    },
+    {
+      "id": "jav-dadiapi-com-6c82abbc",
+      "name": "大地资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-dadiapi-com-6c82abbc-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "e46da0b73a6dd96f4f99ac3d5698ecad5367dd3251c8ab5718538a3838db207c",
+        "main.js": "80033a006899dd59e7288ddd1bbe59f68e7058b3e6cc7c95c3a1951e372783e0"
+      }
+    },
+    {
+      "id": "jav-feifei67-com-c5652797",
+      "name": "成人22 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-feifei67-com-c5652797-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "f5c2cdc6bfde478c1e9826c1aef1637578178fe97f88294636f5c9d872ab3753",
+        "main.js": "fda9c846ef2731cf949d0c37400716fc39a066779d1c444eaa067e553972e8f9"
+      }
+    },
+    {
+      "id": "jav-fhapi9-com-02df19cc",
+      "name": "番号资源 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-fhapi9-com-02df19cc-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "3dd20b806821ec271394a675b173577ee827e70361ec3c51282a926b8320b744",
+        "main.js": "34ecb8434d55d46b0782ed866b608616e5100a1c1de27f896a9568745b51966e"
+      }
+    },
+    {
+      "id": "jav-fhapi9-com-9dce8f38",
+      "name": "番号资源(卡切) · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-fhapi9-com-9dce8f38-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "98875bf51055f6c6dcaf3e42c01f2477ad9d980c1b037110d3ebe7743c5f0876",
+        "main.js": "0bfa5f37a508f09ed7a2ace6977b7bb757503b35944915db7ab83857d2087dcd"
+      }
+    },
+    {
+      "id": "jav-fhapi9-com-a0692be8",
+      "name": "番号资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-fhapi9-com-a0692be8-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "a7e11bfd28f3bcece58faaf4ab75cefd4b62374a6bea79b2d06a5f54dfe78ff5",
+        "main.js": "f17ab79bc66adb6453068ef48922005947066cf09e50ee57eb20f88f282a42d5"
+      }
+    },
+    {
+      "id": "jav-gdlsp-com-2535c1eb",
+      "name": "香奶儿资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-gdlsp-com-2535c1eb-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "b8dec0115f84ebb61ba11ff1d33db00d37eacebf561bf78aa546a9cfb189f277",
+        "main.js": "1a6b186c35dc2c47b20ae5d597dbd2257a492708966eaef208260f9e7a8e6e03"
+      }
+    },
+    {
+      "id": "jav-jcspcj8-com-79b0811a",
+      "name": "熊猫资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-jcspcj8-com-79b0811a-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "b4b4a1a33c2422ca6df21f603aaeaa8a398dc2d4053c9987b03a05c9dcd57df6",
+        "main.js": "925d0d5215460639c06f88fdeabdf2a9824236cc9a2895bbd82a9f037218e26d"
+      }
+    },
+    {
+      "id": "jav-kkzy-me-2ccce283",
+      "name": "KK写真资源-伦理 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-kkzy-me-2ccce283-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "6c43b9444b674f75600dade1d1e106683172dda00040425c23c9a68a4de373c5",
+        "main.js": "af2d185b9edc2eb7513bc74d683718d92e474c07ab0fa57dea4c5c5ac04926c5"
+      }
+    },
+    {
+      "id": "jav-kxgav-com-786364ca",
+      "name": "白嫖资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-kxgav-com-786364ca-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "40ca07107912de1bf91a5132e265f83aa4bcab4abbd91a4301e5dedfbf65aa48",
+        "main.js": "13e824f0a19bb743636b25dc4c9d17b8b54f4e3a177f8ca39a8fec7498bc27ce"
+      }
+    },
+    {
+      "id": "jav-lbapi9-com-707d15f1",
+      "name": "乐播资源 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-lbapi9-com-707d15f1-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "a28f7fb60c1cc40d161f3df66adc34aa0135cbf0275b67350f9696cbe74510a9",
+        "main.js": "7a7e4a5b4162670fc9f2f1961464f4f56dc6d4cd8f17593c92341efd214c107f"
+      }
+    },
+    {
+      "id": "jav-lbapi9-com-a7902ef6",
+      "name": "乐播 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-lbapi9-com-a7902ef6-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "c836d3c6237b64c7f55fb1b6ee686d28453adfe8f8aa59c52878f0f65589b58a",
+        "main.js": "0e4f6e5a5cb472b9fb0c2c56975324074a4af5d7f97b4d1f716f2c91265fbdfe"
+      }
+    },
+    {
+      "id": "jav-lbapiby-com-45c50163",
+      "name": "AIvin · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-lbapiby-com-45c50163-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "0dc65e5049212661f00b4f8bdc6e23681f52295d084d13548cebefd080dd53ba",
+        "main.js": "49ec9ccce3b341ae882d8cb682b139bb88e03838677639ff2fcf17da776d424b"
+      }
+    },
+    {
+      "id": "jav-msnii-com-c9f3f660",
+      "name": "美少女 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-msnii-com-c9f3f660-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "bf7a5bdc720dbb57a4027f93e758f77918bc8a880e1f5353f4db64339dea7225",
+        "main.js": "304572fde96d547ad00ba297f1084219d4da76e7b9080bf1dd0b103396b2300d"
+      }
+    },
+    {
+      "id": "jav-mygzycj-com-3dd6b273",
+      "name": "(18+)JAV名优 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-mygzycj-com-3dd6b273-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "bd39e7c49413e2f01e691f325b8e4e9fac86796a2d050db66101cd6c1243c49b",
+        "main.js": "1b0f227986fb457db85f857151ad835d52dde9f4be4bc153475d0e4c30ac4c2b"
+      }
+    },
+    {
+      "id": "jav-pgxdy-com-66230512",
+      "name": "黄AV资源(已修复) · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-pgxdy-com-66230512-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "180a569c5fb8a5a56189afc9e03ae64be1a121e8f66491d7c35c4ec0db7fc5ea",
+        "main.js": "6ebe6fe012ffe38a5d2039a1309dc1654a8437e59686cdd4f6a8a1c72cd3389b"
+      }
+    },
+    {
+      "id": "jav-reba-aishunxs-com-ab07f019",
+      "name": "热巴资源 · JSON",
+      "version": "1.0.0",
+      "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-reba-aishunxs-com-ab07f019-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "447d061911a054803b4abd0365b410d0cdf67c787222ab43579069169bc33116",
+        "main.js": "29606a22395f8c613d9836700d7ddbaa297ab56665fa150e8280ad0cfdf3217a"
+      }
+    },
+    {
+      "id": "jav-sdszyapi-com-71c8a108",
+      "name": "色屌丝资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-sdszyapi-com-71c8a108-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "abc55f6f345afca8f95cf3163d1cc6f2b5f9ae9f64fa875a29c05a2a7c00470f",
+        "main.js": "d65ab14ef2422d30d5b63eb2342daedf677f10d6d97d51069c6493615fc26c0f"
+      }
+    },
+    {
+      "id": "jav-secj8-com-83a01f24",
+      "name": "(18+)SS资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-secj8-com-83a01f24-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "97f68e3c592dace93e23a292f8680ab341e445140d6d6e523a036b435b3103a2",
+        "main.js": "008c90ac6b9fe0197756d71f0c77ff005361469dc64f36901be8dad7bfcb55b9"
+      }
+    },
+    {
+      "id": "jav-wmcj8-com-17478529",
+      "name": "成人07 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-wmcj8-com-17478529-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "df5d36f39ab3e3d9921a66c56777b50a10bbee5b9e3f39fca48e5e0da19f129e",
+        "main.js": "edb267607b0b087d50d296acff44dc80898d39bda0eba2da789aaf83aeaede6b"
+      }
+    },
+    {
+      "id": "jav-xrbsp-com-2f3165dc",
+      "name": "淫水机 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-xrbsp-com-2f3165dc-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "14380c4d99d9b8ae9474a63fc5cc5a3b8bc334091ed0af41510560bca339365a",
+        "main.js": "d87a8c33dabaee189e3bfd19f826547768369d95e17149e61693e3af018894c0"
+      }
+    },
+    {
+      "id": "jav-zmcj88-com-35e26254",
+      "name": "泡芙资源 · XML",
+      "version": "1.0.0",
+      "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jav-zmcj88-com-35e26254-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "f6aa395f18c0b5bdf8f4ac67611cbff3f644f9d8c8747a5742a10ccb5137b2e2",
+        "main.js": "c3ad18c36d4992914492d4d4416ca0890cc10c8557c98062db9261f4ac4e7760"
+      }
+    }
+  ]
+}

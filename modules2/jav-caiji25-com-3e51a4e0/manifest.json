@@ -1,0 +1,16 @@
+{
+  "id": "jav-caiji25-com-3e51a4e0",
+  "name": "咪咪资源站 · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "www.caiji25.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}

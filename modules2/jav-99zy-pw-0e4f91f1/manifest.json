@@ -1,0 +1,16 @@
+{
+  "id": "jav-99zy-pw-0e4f91f1",
+  "name": "成人25 · JSON",
+  "version": "1.0.0",
+  "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "99zy.pw"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
