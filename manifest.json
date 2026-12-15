@@ -1,0 +1,16 @@
+{
+  "id": "jav-91md-me-8134eaaa",
+  "name": "成人19 · JSON",
+  "version": "1.0.0",
+  "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "91md.me"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
