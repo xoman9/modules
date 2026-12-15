@@ -1,0 +1,16 @@
+{
+  "id": "jav-dadiapi-com-52ce2ea0",
+  "name": "成人09 · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "dadiapi.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
