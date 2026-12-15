@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "id": "jable",
+      "name": "Jable",
+      "version": "1.0.0",
+      "description": "CatVod Java 移植 · 公開頁面分類與搜尋 · 僅直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jable-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "217d31b263b153b819b619985ffb12fe3b73d1c960447dff34048af696325617",
+        "main.js": "ae9004ac307120615002ee561d6eac072349932355f40c12d5cc64604f979100"
+      }
+    }
+  ]
+}
