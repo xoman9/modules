@@ -1,0 +1,16 @@
+{
+  "id": "jav-msnii-com-c9f3f660",
+  "name": "美少女 · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "www.msnii.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
