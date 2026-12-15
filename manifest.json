@@ -1,0 +1,16 @@
+{
+  "id": "jable",
+  "name": "Jable",
+  "version": "1.0.0",
+  "description": "CatVod Java 移植 · 公開頁面分類與搜尋 · 僅直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "jable.tv"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
