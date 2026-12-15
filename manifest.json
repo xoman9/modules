@@ -1,0 +1,16 @@
+{
+  "id": "jav-feifei67-com-c5652797",
+  "name": "成人22 · JSON",
+  "version": "1.0.0",
+  "description": "TVBox JSON 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "www.feifei67.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
