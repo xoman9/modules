@@ -2,6 +2,34 @@
   "format": 1,
   "modules": [
     {
+      "id": "hanime1",
+      "name": "Hanime1",
+      "version": "1.0.1",
+      "description": "分类视频 · 在线搜索 · 多清晰度 · 日本 IP 无法访问",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-hanime1-api1-v1.0.1",
+      "sha256": {
+        "manifest.json": "d90efd95958760d8ab9d935a0f249e49f72625c8a475d5d584fa3a7028a54829",
+        "main.js": "f14bd4bffcfbc24cf259de527e7fb2e0da3aaaa86f75ae3eed0de5575a1a1dc1"
+      }
+    },
+    {
+      "id": "jable",
+      "name": "Jable",
+      "version": "1.0.0",
+      "description": "CatVod Java 移植 · 公開頁面分類與搜尋 · 僅直接媒體",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-jable-api1-v1.0.0",
+      "sha256": {
+        "manifest.json": "217d31b263b153b819b619985ffb12fe3b73d1c960447dff34048af696325617",
+        "main.js": "ae9004ac307120615002ee561d6eac072349932355f40c12d5cc64604f979100"
+      }
+    },
+    {
       "id": "jav-91md-me-8134eaaa",
       "name": "成人19 · JSON",
       "version": "1.0.0",
@@ -503,6 +531,20 @@
       "sha256": {
         "manifest.json": "f6aa395f18c0b5bdf8f4ac67611cbff3f644f9d8c8747a5742a10ccb5137b2e2",
         "main.js": "c3ad18c36d4992914492d4d4416ca0890cc10c8557c98062db9261f4ac4e7760"
+      }
+    },
+    {
+      "id": "missav",
+      "name": "MissAV",
+      "version": "1.0.2",
+      "description": "分类视频 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "xoman9/modules",
+      "tag": "module-missav-api1-v1.0.2",
+      "sha256": {
+        "manifest.json": "dfde85817039ea20d390a55ad4905234e4953c4effba6034b4ab7f6dbb582457",
+        "main.js": "ab1932a66b1c931f5847d37338e59b68352b458d6990aa22c30a3192780f6e0d"
       }
     }
   ]

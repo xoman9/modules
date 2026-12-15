@@ -3,10 +3,11 @@
   "source_commit": "244c9d86055f93ad73cd8590030932f0c5f79e0e",
   "source_blob_sha": "e3b70aee00a7745f0ae0989d1a44081f43090ada",
   "total": 127,
-  "modules": 36,
+  "modules": 39,
   "status_counts": {
-    "unsupported": 16,
-    "converted": 36,
+    "unsupported": 13,
+    "reused_js": 2,
+    "converted": 37,
     "duplicate": 75
   },
   "input_type_counts": {
@@ -302,6 +303,31 @@
       "source_count": 1,
       "external_parser_omitted": false,
       "tag": "module-jav-zmcj88-com-35e26254-api1-v1.0.0"
+    },
+    {
+      "id": "jable",
+      "name": "Jable",
+      "type": 3,
+      "source_count": 1,
+      "tag": "module-jable-api1-v1.0.0",
+      "origin": "shichuanenhui/CatVodSpider18@29ae20d8bb83fcc9a294f5b3fafb32382d724f36",
+      "verification": "offline synthetic fixtures; remote source not tested"
+    },
+    {
+      "id": "hanime1",
+      "name": "Hanime1",
+      "type": 3,
+      "source_count": 1,
+      "tag": "module-hanime1-api1-v1.0.1",
+      "origin": "existing native JS module; replacement, not exact Java port"
+    },
+    {
+      "id": "missav",
+      "name": "MissAV",
+      "type": 3,
+      "source_count": 1,
+      "tag": "module-missav-api1-v1.0.2",
+      "origin": "existing native JS module; replacement, not exact Java port"
     }
   ],
   "rows": [
@@ -311,7 +337,7 @@
       "name": "🌕推荐┃豆瓣",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Metadata-only recommendation provider, not a playable source; original client API not verified."
     },
     {
       "row": 2,
@@ -319,7 +345,7 @@
       "name": "🔞资源┃玩偶",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Encoded or external playback parser; no verified direct JS replacement."
     },
     {
       "row": 3,
@@ -327,31 +353,34 @@
       "name": "🔞资源┃18Av",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Age confirmation and external playback parser; requires verification without automatic gate acceptance."
     },
     {
       "row": 4,
       "key": "Hanime",
       "name": "🔞资源┃H動漫",
       "type": 3,
-      "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "status": "reused_js",
+      "module": "hanime1",
+      "verification": "Offline; no live playback verification"
     },
     {
       "row": 5,
       "key": "Jable",
       "name": "🔞资源┃Jable",
       "type": 3,
-      "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "status": "converted",
+      "module": "jable",
+      "verification": "Offline; no live playback verification"
     },
     {
       "row": 6,
       "key": "Miss",
       "name": "🔞资源┃MissAv",
       "type": 3,
-      "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "status": "reused_js",
+      "module": "missav",
+      "verification": "Offline; no live playback verification"
     },
     {
       "row": 7,
@@ -359,7 +388,7 @@
       "name": "🔞熊猫视频┃珍惜",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Third-party proxy and signed requests; no verified direct JS replacement."
     },
     {
       "row": 8,
@@ -367,7 +396,7 @@
       "name": "🔞我为人人┃珍惜",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Compressed-response decoding and source compatibility not verified."
     },
     {
       "row": 9,
@@ -375,7 +404,7 @@
       "name": "🔞91┃珍惜",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Original source is a third-party host; source and access requirements not verified."
     },
     {
       "row": 10,
@@ -383,7 +412,7 @@
       "name": "🔞51吃瓜┃图密√",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Encrypted thumbnails and content provenance not verified."
     },
     {
       "row": 11,
@@ -391,7 +420,7 @@
       "name": "🔞XVideos┃珍惜",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Original source is a third-party host, not the named service; access and provenance not verified."
     },
     {
       "row": 12,
@@ -399,7 +428,7 @@
       "name": "🔞迷妹┃珍惜",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "External search API and source compatibility not verified."
     },
     {
       "row": 13,
@@ -407,7 +436,7 @@
       "name": "🔞223ROU┃视频",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Source availability and direct media compatibility not verified."
     },
     {
       "row": 14,
@@ -415,7 +444,7 @@
       "name": "🔞嗨片直播┃视频",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Source availability and direct media compatibility not verified."
     },
     {
       "row": 15,
@@ -423,7 +452,7 @@
       "name": "🔞久久爱片┃视频",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Source availability and direct media compatibility not verified."
     },
     {
       "row": 16,
@@ -431,7 +460,7 @@
       "name": "🔞肉视频┃科学",
       "type": 3,
       "status": "unsupported",
-      "reason": "TVBox Java/JAR spider; GuoApp only runs JavaScript"
+      "reason": "Content provenance and source compatibility not verified."
     },
     {
       "row": 17,
@@ -1436,6 +1465,7 @@
   "notes": [
     "No TVBox Java/JAR execution or external parser services.",
     "Converted modules marked adult=true as this is the JAV collection.",
-    "Offline schema and adapter tests only; remote catalog/playback not verified."
+    "Offline schema and adapter tests only; remote catalog/playback not verified.",
+    "Added one MIT-licensed Java source port and two existing JS replacements. No JAR execution or access-gate circumvention. Live access and playback not verified."
   ]
 }
