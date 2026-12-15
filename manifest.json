@@ -1,0 +1,16 @@
+{
+  "id": "jav-lbapi9-com-a7902ef6",
+  "name": "乐播 · XML",
+  "version": "1.0.0",
+  "description": "TVBox XML 採集接口 · 分類與目錄 · 直接媒體",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "lbapi9.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "allowEmptyCatalog": true
+}
