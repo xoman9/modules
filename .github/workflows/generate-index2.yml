@@ -1,0 +1,30 @@
+name: Generate TVBox index2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/generate-index2.yml'
+      - 'scripts/convert_tvbox.py'
+      - 'scripts/tvbox_adapter.js'
+      - 'scripts/test_tvbox_adapter.js'
+permissions:
+  contents: write
+concurrency:
+  group: index2-generation
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test XML and JSON adapters with offline fixtures
+        run: node scripts/test_tvbox_adapter.js scripts/tvbox_adapter.js
+      - name: Generate and publish independent index2
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 scripts/convert_tvbox.py --publish
